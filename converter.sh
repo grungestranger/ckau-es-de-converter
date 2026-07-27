@@ -40,8 +40,6 @@ for sys_dir in "$ROMS_DIR/"*; do
 				rm -rf "$sys_dir"
 			fi
 		elif [[ "$SYS" == "$sys_dir_basename" ]] || [[ "$SYS" == "" ]]; then
-			sys_dir_basename="$(basename "$sys_dir")"
-
 			# gamelist
 
 			gamelist="$sys_dir/gamelist.xml"
@@ -168,4 +166,3 @@ for sys_dir in "$ROMS_DIR/"*; do
 		fi
 	fi
 done
-
